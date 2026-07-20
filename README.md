@@ -101,4 +101,3 @@ The model is implemented with live, auditable spreadsheet formulas on the `Holt-
 ---
 
 *Methodology reference: Hyndman & Athanasopoulos, "Forecasting: Principles and Practice" — Holt-Winters seasonal method.*
-<img width="854" height="2061" alt="image" src="https://github.com/user-attachments/assets/b9afe842-801a-4a87-9e4c-6fe2b592dd18" />
